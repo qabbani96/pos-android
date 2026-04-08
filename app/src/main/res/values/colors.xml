@@ -1,0 +1,23 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <!-- Brand -->
+    <color name="primary">#1976D2</color>
+    <color name="primary_dark">#1565C0</color>
+    <color name="primary_light">#BBDEFB</color>
+    <color name="accent">#FF6F00</color>
+
+    <!-- Status -->
+    <color name="success">#388E3C</color>
+    <color name="warning">#F57C00</color>
+    <color name="error">#D32F2F</color>
+
+    <!-- Neutrals -->
+    <color name="background">#F5F5F5</color>
+    <color name="surface">#FFFFFF</color>
+    <color name="divider">#E0E0E0</color>
+    <color name="text_primary">#212121</color>
+    <color name="text_secondary">#757575</color>
+
+    <!-- Status bar -->
+    <color name="statusBarColor">#1565C0</color>
+</resources>

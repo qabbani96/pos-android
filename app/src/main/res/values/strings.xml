@@ -1,0 +1,28 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">POS Cashier</string>
+    <string name="login_subtitle">Sign in to continue</string>
+
+    <!-- Labels -->
+    <string name="label_username">Username</string>
+    <string name="label_password">Password</string>
+    <string name="label_total">TOTAL</string>
+
+    <!-- Hints -->
+    <string name="hint_username">Enter your username</string>
+    <string name="hint_password">Enter your password</string>
+    <string name="hint_scan_barcode">Scan or type barcode…</string>
+
+    <!-- Buttons -->
+    <string name="btn_login">Sign In</string>
+    <string name="btn_logout">Logout</string>
+    <string name="btn_search">Search</string>
+    <string name="btn_checkout">Checkout</string>
+    <string name="btn_clear">Clear</string>
+    <string name="btn_remove">Remove</string>
+    <string name="btn_print_receipt">Print Receipt</string>
+    <string name="btn_new_sale">New Sale</string>
+
+    <!-- Messages -->
+    <string name="empty_cart">Scan a barcode to add items</string>
+</resources>

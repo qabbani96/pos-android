@@ -1,0 +1,36 @@
+# Android Studio / IntelliJ
+*.iml
+.gradle/
+.idea/
+local.properties
+.DS_Store
+build/
+captures/
+.externalNativeBuild/
+.cxx/
+*.apk
+*.aab
+*.ap_
+
+# Android keystore (NEVER commit)
+*.jks
+*.keystore
+keystore.properties
+release-keystore.jks
+
+# Logs
+*.log
+
+# VS Code
+.vscode/
+
+# OS
+.DS_Store
+Thumbs.db
+
+# Env / secrets
+.env
+secrets.properties
+
+# NDK
+obj/
